@@ -1,13 +1,13 @@
 {% set name = "cyvlfeat" %}
-{% set version = "0.8.2" %}
+{% set version = "0.8.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5324c2ab819f6fabe2fbdc0f5571ce2ab6c25406cecc39262bb2735f4c1654cf
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: f3262500369f1792aa4539032f9ba210ea0e29400a50291c907e9028c7c4d37d
 
 build:
   number: 0
